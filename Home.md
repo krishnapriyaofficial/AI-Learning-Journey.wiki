@@ -1,0 +1,2 @@
+# Welcome to the AI-Learning-Journey wiki!
+A **_personal log of my AI learning journey—notes_**, experiments, projects, and resources covering machine learning, deep learning, LLMs, and practical AI applications. Built to track progress, share what I learn, and document the path from fundamentals to real-world projects.
